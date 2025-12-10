@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
+* {
+    margin: 0px;
+    font-family:Bebas Neue ;
+    letter-spacing: 2px;
+}
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    
+}
+.credits{
+    
+
+    background-color: rgb(34, 88, 197);
+    color: aliceblue;
+    padding: 5px;
+}
+
+header {
+    display: flex;
+    text-align: center;
+    justify-content:space-between ;
+    background-color: aqua;
+    color: black;
+    padding: 10px ;
+}
+p {
+    margin: px 25px;
+    font-family:'Times New Roman', Times, serif;
+    padding: 10px;
+    
+
+    
+}
+.picks{
+    background-color: bisque;
+    padding: 10px;
+    
+}
+.js-playerPick{
+    padding: 10px 3px 0px 3px;
+}
+.js-computerPick{
+    padding: 10px 3px 5px 3px;
+}
+.js-result{
+    display: flex;
+    justify-content: center;
+    background-color:rgb(176, 219, 111);
+    padding: 20px;
+}
+
+
+.resetbuttondiv{
+    display: flex;
+    justify-content: center;
+    background-color: aquamarine;
+}
+
+
+.js-selection {
+    background-color:cadetblue;
+    margin: 0px;
+    display: flex;
+    justify-content:space-around;
+}
+
+.js-scoreCard{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(74, 78, 78);
+    color: white;
+    padding: 20px;
+}
+span.divison {
+    display: flex;
+}
+i {
+    justify-content: space-between;
+    margin: 10px;
+    font-size: x-large;
+}
+
+button {
+    padding: 10px;
+    margin: 10px 20px;
+    border-radius: 100px;
+    
+
+}
+button:hover{
+    background-color: rgba(93, 225, 69, 0.861);
+    border-radius: 50px;
+}
+button.resetbutton:hover{
+    background-color: rgb(221, 43, 43);
+}
+button:active{
+    background-color: rgb(187, 221, 136);
+}

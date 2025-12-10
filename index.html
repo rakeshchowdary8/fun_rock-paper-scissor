@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <header>
+    <h1>Rock Paper Scissors</h1>
+    <span class="divison"> <i class="fa-solid fa-hand-fist"></i> <i class="fa-solid fa-hand"></i> <i class="fa-solid fa-hand-scissors"></i></span>
+    </header>
+    <div class="main">
+        <div class="js-selection">
+            <button onclick="playGame('rock')">✊ Rock</button>
+            <button onclick="playGame('paper')">✋ Paper</button>
+            <button onclick="playGame('scissor')">✌️ Scissor</button>
+        </div>
+        
+        <p class="js-scoreCard">Start the Game</p>
+        <div class="picks">
+            <p class="js-playerPick">Your Pick &nbsp;&nbsp;&nbsp;&nbsp&nbsp&nbsp&nbsp: NONE</p>
+            <p class="js-computerPick">Computer Pick : NONE</p>
+        </div>
+        <p class="js-result">NONE</p>
+        <div class="resetbuttondiv">
+            <button class = "resetbutton" onclick="scoreReset()">Reset Score</button>
+        </div>
+        <div class="credits">
+            <p>Desinged and Developed by Rakesh Chowdary</p>
+            <p>Connect With Me :</p>
+            <p><a href="https://x.com/RAKESHC21091142"><i class="fa-brands fa-x-twitter"></i></a></i> <a href="https://www.linkedin.com/in/rakeshchowdary8/"><i class="fa-brands fa-linkedin"></i></a> <a href="https://github.com/rakeshchowdary8"><i class="fa-brands fa-github"></i></a></p>
+        </div>
+    
+    </div>
+    
+    
+<script src="script.js"></script>
+</body>
+</html>
